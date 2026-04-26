@@ -1,0 +1,1 @@
+# Stores credentials, constants, and environment settings

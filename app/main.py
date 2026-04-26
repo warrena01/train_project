@@ -1,0 +1,1 @@
+# Entry point - wires everything together (API + background tasks)
